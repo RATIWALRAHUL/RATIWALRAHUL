@@ -2529,7 +2529,7 @@ y="145"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-06-15: 10 contributions</title>
 
@@ -2961,7 +2961,7 @@ y="165"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-07-21: 10 contributions</title>
 
@@ -3153,7 +3153,7 @@ y="205"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-08-06: 11 contributions</title>
 
@@ -3201,7 +3201,7 @@ y="145"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-08-10: 10 contributions</title>
 
@@ -3333,7 +3333,7 @@ y="225"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-08-21: 11 contributions</title>
 
@@ -3369,7 +3369,7 @@ y="145"
 width="15"
 height="15"
 rx="3"
-fill="#7C4DCE">
+fill="#51348A">
 
 <title>2026-08-24: 11 contributions</title>
 
@@ -3501,7 +3501,7 @@ y="225"
 width="15"
 height="15"
 rx="3"
-fill="#51348A">
+fill="#2D2148">
 
 <title>2026-09-04: 5 contributions</title>
 
@@ -4617,9 +4617,21 @@ y="125"
 width="15"
 height="15"
 rx="3"
+fill="#A78BFA">
+
+<title>2026-12-06: 29 contributions</title>
+
+</rect>
+
+<rect
+x="1120"
+y="145"
+width="15"
+height="15"
+rx="3"
 fill="#161B22">
 
-<title>2026-12-06: 0 contributions</title>
+<title>2026-12-07: 0 contributions</title>
 
 </rect>
 
@@ -4640,7 +4652,7 @@ font-family="Arial, Helvetica, sans-serif"
 font-size="28"
 font-weight="700">
 
-339
+368
 
 </text>
 
@@ -4689,7 +4701,7 @@ font-family="Arial, Helvetica, sans-serif"
 font-size="20"
 font-weight="600">
 
-06 Dec 2026
+07 Dec 2026
 
 </text>
 
